@@ -6,6 +6,16 @@ This project seeks to catalogue and document the research made about the math to
 
 In this research we will be using the O(f(x)) notation to describe the number of steps each search algorithm uses to complete a task, where f(x) will be completely speculative, based on parameter experimentation done in Jupyter and Sage Manifolds, and the return time.
 
+### Sage Manifold Tensor Search
+
+Through Experiments we can assume the calculation of each tensor searches said tensor's required elements through basic linear search, where the calculation of the resulting element is given in the instantiation of a Term Object
+
+### Sage Manifold Plotting
+
+Through Experiments we can assume the plotting is made on a predefined space, where it linearly calculates the vector value of each point, and the where the next point will be, where both are done by their own respective objects
+
+***
+
 ## Basic Relativistic Terminology:
 
 
