@@ -13,8 +13,21 @@ A frame of reference is how an observer(element in the test environment), denote
 
 Any set of variables that can be use to map a point to an environment. The most basic coordinate system is the Euclidean <x, y, z>, though for irregular surfaces other coordinate systems can be used such as <r, Θ, ɸ> to map a point in a sphere. Each Frame of Reference has its own coordinate system.
 
+### Basis Vector
+
+An observer describes each element's change in position in units of the basis vector associated to its coordinate. 
+
+Example: If we use a football field as a basic measuring unit of length, or basis, we can say Manhattan is about 196.5 Football fields across
+
+in the same vein, we can use base velocity vectors to describe other elements' velocities
+
 ### Metric
 
-A square matrix with MxM dimensions, being M = {1,...n}, where q(i, j) will tell the basis vector x(i, j) will change immediately. The most basic metric is a Minkowski Space Metric, which describes the shift for a flat space time, where the transformation between basis vector will be given by the Lorentz Transformation
+A square matrix with MxM dimensions, being M = {1,...n}, where q(i, j) will tell how the basis vector x(i, j) will change immediately.
+
+Example: If we keep using football fields as a basic measuring unit, but with each measurement, it's length changes by 1ft, it's g(x, x) will basically have to say that every time we measure we have to do x - 1ft.
+
+The most basic metric is a Minkowski Space Metric, which describes the shift for a flat space time, where the transformation between basis vector will be given by the Lorentz Transformation
+
 <img width="1024" alt="Sem título 188" src="https://user-images.githubusercontent.com/9025599/171075079-4f8a7684-bd61-45fc-a5d1-14544d38b5cf.png">
 
