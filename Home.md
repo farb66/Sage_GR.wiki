@@ -2,7 +2,11 @@ This project seeks to catalogue and document the research made about the math to
 
 ***
 
-## Basic Terminology:
+## Computational Analysis Methodology:
+
+In this research we will be using the O(f(x)) notation to describe the number of steps each search algorithm uses to complete a task, where f(x) will be completely speculative, based on parameter experimentation done in Jupyter and Sage Manifolds, and the return time.
+
+## Basic Relativistic Terminology:
 
 
 ### Frame of Reference
@@ -31,3 +35,8 @@ The most basic metric is a Minkowski Space Metric, which describes the shift for
 
 <img width="1024" alt="Sem título 188" src="https://user-images.githubusercontent.com/9025599/171075079-4f8a7684-bd61-45fc-a5d1-14544d38b5cf.png">
 
+### Christoffel Symbols
+
+A X by X by X matrix composed of four 4 X 4 matrixes derived from the metric tensor. This Tensor stores how the metric changes across the surface, by analyzing how the basis vectors changes across a pathway geodesic.
+
+Example: Suppose we still are measuring the length of Manhattan with the shrinking football fields. The Christoffel symbols will tell us the total change the ruler we are using(the football field) will suffer, when we finish measuring up Manhattan, where 𝛤(x, x, x) will tell how many feet total we lost measuring Manhattan, or how (x, x) will change across x
