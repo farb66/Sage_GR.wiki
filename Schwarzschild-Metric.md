@@ -11,10 +11,22 @@ The Schwarzchild Metric is a 4 dimensional metric tensor describing a singularit
 
 The most commonly used coordinate system to describe such metric is a Spherical coordinate system, or Schwarzschild-Droste coordinate system, which would describe the orbit of an object free falling towards the massive body. 
 
+![IMG_6974](https://user-images.githubusercontent.com/9025599/175790372-f2a42034-2eee-401c-bb37-6fc5cc870057.jpg)
+
+
+***
+
+
 # Metrics
 
 ![Captura de Tela 2022-06-25 às 17 24 21](https://user-images.githubusercontent.com/9025599/175789584-c9d77370-7510-4e8e-8a09-4dfc39c9beb2.png)
 
+This Metric is a 4x4 metric expanded from the Lorentz-Minkowski metric, where the local velocity of an object is a function of the massive body's gravitational pull, and both Newton's Gravitational constant G, and Light's Speed C are implicit.
+
+## Schwarzschild Transform
+![IMG_6973](https://user-images.githubusercontent.com/9025599/175790380-d389478e-f717-4505-a3b8-d7721c784335.jpg)
+
+***
 
 # References
 * [0]: "Gravity"- Hartle, James; Chapter 12.1
