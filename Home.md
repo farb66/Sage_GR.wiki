@@ -45,8 +45,20 @@ The most basic metric is a Minkowski Space Metric, which describes the shift for
 
 <img width="1024" alt="Sem título 188" src="https://user-images.githubusercontent.com/9025599/171075079-4f8a7684-bd61-45fc-a5d1-14544d38b5cf.png">
 
+### Vector Field
+
+We can map on a surface a set of vectors, indicating how our basis will change if we move across it. 
+
+Example: if we laid those shrinking football fields we are using as basis vectors across the entirety of manhattan, we would create a field of Football Fields, but since they are our basis vectors, we would call this field our vector field.
+
 ### Christoffel Symbols
 
 A X by X by X matrix composed of four 4 X 4 matrixes derived from the metric tensor. This Tensor stores how the metric changes across the surface, by analyzing how the basis vectors changes across a pathway geodesic.
 
 Example: Suppose we still are measuring the length of Manhattan with the shrinking football fields. The Christoffel symbols will tell us the total change the ruler we are using(the football field) will suffer, when we finish measuring up Manhattan, where 𝛤(x, x, x) will tell how many feet total we lost measuring Manhattan, or how (x, x) will change across x
+
+### Riemann Tensors
+
+Expanding upon the Christoffel Symbols, the Riemann Tensors contains 4 4x4x4 matrixes, that seek to tell how the vectors space across the entire surface changes, based on the changes in the lines created from 𝛤.
+
+Example: Suppose we are still measuring Manhattan with that shrinking football field, but if we stray from the lengthwise line we previously had, we can notice the field shrinks not only in length, but also width, by 1 ft per measurement as well. If we tried to measure the width across Manhattan, we'd have to account the shrinking of width, so we use the Christoffel Symbols. For to expand this cross of fields into the whole area of Manhattan described by this football fields, we'd have to account by both Length and Width shrinking across the area, so we use the Riemann Tensor.
