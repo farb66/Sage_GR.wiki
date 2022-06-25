@@ -20,5 +20,3 @@ The most commonly used coordinate system to describe such metric is a Spherical 
 * [0]: "Gravity"- Hartle, James; Chapter 12.1
 * [[1]: Schwartzchild Metric](https://jila.colorado.edu/~ajsh/bh/schwp.html)
 * [[2]: SageManifolds Notebook Example 1](https://nbviewer.org/github/sagemanifolds/SageManifolds/blob/master/Notebooks/SM_basic_Schwarzschild.ipynb)
-![Captura de Tela 2022-06-25 às 17 24 21](https://user-images.githubusercontent.com/9025599/175789580-07c90452-e92f-462b-be01-96008c952fe8.png)
-
