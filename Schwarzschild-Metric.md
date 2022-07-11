@@ -60,7 +60,6 @@ The coordinate system used to describe bodies in said Manifold was also declared
 # References
 * [0]: "Gravity"- Hartle, James; Chapter 12.1
 * [[1]: Schwartzchild Metric](https://jila.colorado.edu/~ajsh/bh/schwp.html)
-* [[2]: SageManifolds Notebook Example 1]
-(https://nbviewer.org/github/sagemanifolds/SageManifolds/blob/master/Notebooks/SM_basic_Schwarzschild.ipynb)
+* [[2]: SageManifolds Notebook Example 1](https://nbviewer.org/github/sagemanifolds/SageManifolds/blob/master/Notebooks/SM_basic_Schwarzschild.ipynb)
 * [[3]: SageManifolds Notebook Example 2](https://nbviewer.jupyter.org/github/sagemanifolds/SageManifolds/blob/master/Notebooks/SM_Schwarzschild.ipynb)
 * [[4]: SageManifolds Notebook Example 3](https://nbviewer.jupyter.org/github/egourgoulhon/SageMathTour/blob/master/Notebooks/demo_pseudo_Riemannian_Schwarzschild.ipynb)
