@@ -47,7 +47,7 @@ To set up the code, we used Latex to display equations and graphs, and python's 
 
 ![Captura de Tela 2022-07-11 às 16 32 07](https://user-images.githubusercontent.com/9025599/178343732-eb41e3f9-8887-4886-822c-7358e9ee42e9.png)
 
-### Creatina the Space the basic coordinate system
+### Creating the Space the basic coordinate system
 
 Here a Manifold(The space around our massive body) was created. The Riemann Tensors will measure how it behaves when a body is projected there.
 
@@ -63,4 +63,4 @@ The coordinate system used to describe bodies in said Manifold was also declared
 * [[2]: SageManifolds Notebook Example 1]
 (https://nbviewer.org/github/sagemanifolds/SageManifolds/blob/master/Notebooks/SM_basic_Schwarzschild.ipynb)
 * [[3]: SageManifolds Notebook Example 2](https://nbviewer.jupyter.org/github/sagemanifolds/SageManifolds/blob/master/Notebooks/SM_Schwarzschild.ipynb)
-* [[4]: SageManifolds Notebook Example 3]](https://nbviewer.jupyter.org/github/egourgoulhon/SageMathTour/blob/master/Notebooks/demo_pseudo_Riemannian_Schwarzschild.ipynb)
+* [[4]: SageManifolds Notebook Example 3](https://nbviewer.jupyter.org/github/egourgoulhon/SageMathTour/blob/master/Notebooks/demo_pseudo_Riemannian_Schwarzschild.ipynb)
