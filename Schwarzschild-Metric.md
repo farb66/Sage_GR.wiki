@@ -24,6 +24,9 @@ The most commonly used coordinate system to describe such metric is a Spherical 
 This Metric is a 4x4 metric expanded from the Lorentz-Minkowski metric, where the local velocity of an object is a function of the massive body's gravitational pull, and both Newton's Gravitational constant G, and Light's Speed C are implicit.
 
 ## Schwarzschild Transform
+
+As with the Lorentz Transform, the Schwarzchild Transform has the purpose to shift from one Reference Frame's coordinate system to another, by providing a matrix that'll shift each element of said coordinate to no another. In this case, the Schwarzschild Transform is composed of both it's own gamma function, that makes sure the Null Geodesic Reference shifts to one that's not in rest, by finding the shift in local velocity, and another function that hits from <T, x, y, z> to <t, 𝑟, 𝜃, 𝜙>, using trigonometric functions. Below, the we can see that its gamma function is an adaption of Lorentz's, but only for the local frame, since it's velocity is local.
+
 ![IMG_6973](https://user-images.githubusercontent.com/9025599/175790380-d389478e-f717-4505-a3b8-d7721c784335.jpg)
 
 ***
