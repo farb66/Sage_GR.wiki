@@ -55,6 +55,15 @@ The coordinate system used to describe bodies in said Manifold was also declared
 
 ![Captura de Tela 2022-07-11 às 16 33 17](https://user-images.githubusercontent.com/9025599/178344344-9b4a170d-f7fb-4994-9939-77a9ea5336a4.png)
 
+### Declaring the Transform Metric
+
+Here, by using the Schwarzschild Radius, previously derived, and the Transform, we create a defined object from the Metric class, containing the Basis Transform for each axis from an In Rest Reference Frame to a Schwarzchild-Droste Frame. 
+
+This metric object is not a generic python matrix object, since it can only contain another SageMath type: expressions. Those expressions are defined by the programmer, and can be operated upon, such as we see in the calculation of its Christoffel Symbols, where the operations routine to Calculate such Metric is also stored in the Metric class, being a set of interpolating matricial expressions taking the elements of g as argument. This is a linear process, but only calculated once, then stored into memory, as asserted by an experiment in timing between each command line. 
+
+![Captura de Tela 2022-07-12 às 15 56 06](https://user-images.githubusercontent.com/9025599/178572651-30465fd6-dac7-45f5-b03a-430ca3b6187e.png)
+
+
 ***
 
 # References
