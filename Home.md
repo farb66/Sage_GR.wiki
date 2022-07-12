@@ -57,6 +57,8 @@ A X by X by X matrix composed of four 4 X 4 matrixes derived from the metric ten
 
 Example: Suppose we still are measuring the length of Manhattan with the shrinking football fields. The Christoffel symbols will tell us the total change the ruler we are using(the football field) will suffer, when we finish measuring up Manhattan, where 𝛤(x, x, x) will tell how many feet total we lost measuring Manhattan, or how (x, x) will change across x
 
+[This might be useful to better understand such concept](https://youtu.be/3NnZzRb7L58)
+
 ### Riemann Tensors
 
 Expanding upon the Christoffel Symbols, the Riemann Tensors contains 4 4x4x4 matrixes, that seek to tell how the vectors space across the entire surface changes, based on the changes in the lines created from 𝛤.
