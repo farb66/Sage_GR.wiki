@@ -59,10 +59,18 @@ The coordinate system used to describe bodies in said Manifold was also declared
 
 Here, by using the Schwarzschild Radius, previously derived, and the Transform, we create a defined object from the Metric class, containing the Basis Transform for each axis from an In Rest Reference Frame to a Schwarzchild-Droste Frame. 
 
-This metric object is not a generic python matrix object, since it can only contain another SageMath type: expressions. Those expressions are defined by the programmer, and can be operated upon, such as we see in the calculation of its Christoffel Symbols, where the operations routine to Calculate such Metric is also stored in the Metric class, being a set of interpolating matricial expressions taking the elements of g as argument. This is a linear process, but only calculated once, then stored into memory, as asserted by an experiment in timing between each command line, where the Christoffel symbol calculation would be a product of (N*N)^4, combining g with itself 4 times, or O(N^8) search complexity, with N being the number of dimensions being treated, typically either 3, o4 4. 
+This metric object is not a generic python matrix object, since it can only contain another SageMath type: expressions. Those expressions are defined by the programmer, and can be operated upon, such as we see in the calculation of its Christoffel Symbols, where the operations routine to Calculate such Metric is also stored in the Metric class, being a set of interpolating matricial expressions taking the elements of g as argument. This is a linear process, but only calculated once, then stored into memory, as asserted by an experiment in timing between each command line, where the Christoffel symbol calculation would be a product of (N*N)^2 or in this case (4x4)^2, combining g with itself, or O((N^2)^2) = O(N^4) search complexity, with N being the number of dimensions being treated, with each coordinate axis having its own NxN matrix storing how it shifts across each axis, being calculated by using the Lagrangian path of least energy, using a complexity of O(Nˆ2) for the inverse matrix, having a total complexity of O(N^4) + O(N^2) = O(N^4).
+
+In this case, the perpendicular axis allow us to have a diagonal metric, so most of the Christoffel symbol will be populated by 0s. 
 
 ![Captura de Tela 2022-07-12 às 15 56 06](https://user-images.githubusercontent.com/9025599/178572651-30465fd6-dac7-45f5-b03a-430ca3b6187e.png)
 
+### Riemann Tensor
+
+To calculate the area's distortion we calculate the variation of the Christoffel symbols across each of the coordinate axis, as stated before. This is a 4 dimensional matrix of 4x4x4x4 order, or a ((N*N)^2)^2 order of search complexity, since we combine the Christoffel symbols with itself to see the shift in the world line to produces. The final search complexity would be O((N^4)^2) = O(N^8) with the calculation complexity being the same as Christoffel's, so the total complexity will result in O(N^8)
+
+
+![Captura de Tela 2022-08-01 às 16 10 03](https://user-images.githubusercontent.com/9025599/182227447-c64755bd-bc9a-4f0d-b4fc-ebceff22b2ea.png)
 
 ***
 
