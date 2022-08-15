@@ -59,6 +59,8 @@ Example: Suppose we still are measuring the length of Manhattan with the shrinki
 
 [This might be useful to better understand such concept](https://youtu.be/3NnZzRb7L58)
 
+<img width="1024" alt="IMG_7019" src="https://user-images.githubusercontent.com/9025599/184705594-998bb4f2-c39b-46f7-a960-57b2109b7f3f.PNG">
+
 ### Riemann Tensors
 
 Expanding upon the Christoffel Symbols, the Riemann Tensors contains 4 4x4x4 matrixes, that seek to tell how the vectors space across the entire surface changes, based on the changes in the lines created from 𝛤.
