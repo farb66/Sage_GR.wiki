@@ -59,7 +59,7 @@ Example: Suppose we still are measuring the length of Manhattan with the shrinki
 
 [This might be useful to better understand such concept](https://youtu.be/3NnZzRb7L58)
 
-<img width="1024" alt="IMG_7019" src="https://user-images.githubusercontent.com/9025599/184705594-998bb4f2-c39b-46f7-a960-57b2109b7f3f.PNG">
+<img width="1024" alt="Sem título 243" src="https://user-images.githubusercontent.com/9025599/184706242-bce530eb-6432-44bf-b3d3-f87ec734c3d4.png">
 
 ### Riemann Tensors
 
