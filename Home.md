@@ -59,6 +59,8 @@ Depending on the shape of the manifold we are working with, the direction of an 
 
 Example: We can't lay football field across manhattan lengthwise, once manhattan is not a perfect rectangle. For a better approximation we'd have to contour the edges of the island with the fields. This way the end of one field won't be parallel to the end of its sucessor, the player's v'[x, x] vector, then, will have to change accordingly, i.e.: it won't be an arrow parallel to the field length, but pointing diagonally. For that it'll have to interpolate with the g[x, y] and g[y, x] scalars.
 
+![istockphoto-967993374-612x612](https://github.com/farb66/Sage_GR/assets/9025599/313cb74a-ebea-4c3c-8ac2-dd7a647a10c8)
+
 ### Christoffel Symbols
 
 A X by X by X matrix composed of four 4 X 4 matrixes derived from the metric tensor. This Tensor stores how the metric changes across the surface, by analyzing how the basis vectors changes across a pathway geodesic.
