@@ -37,11 +37,13 @@ in the same vein, we can use base velocity vectors to describe other elements' v
 
 ### Metric
 
-A square matrix with MxM dimensions, being M = {1,...n}, where q(i, j) will tell how the basis vector x(i, j) will change immediately.
+A square matrix with MxM dimensions, being M = {1,...n}, where g[i, j] will inform the direction and magnitude of the v[i, j] vector at point x[i, j].
 
-Example: If we keep using football fields as a basic measuring unit, but with each measurement, it's length changes by 1ft, it's g(x, x) will basically have to say that every time we measure we have to do x - 1ft.
+Example: If we keep using football fields as a base measuring unit, but with each measurement, its length is reduced by 1ft; so for a point at the end of each field, the vector magnitude will be v[i, j] - 1ft. 
 
-The most basic metric is a Minkowski Space Metric, which describes the shift for a flat space time, where the transformation between basis vector will be given by the Lorentz Transformation
+Mapping the length of the field to the [x, x] axis, the g[x, x] scalar tells how the vector v[x, x] will change at the end of each field. For a player at the end of a given shrunken field, he'll have to run the length of the current field X times the new basis vector v'[x, x] = v[x, x]*g[x, x] to get to the end of the next field.
+
+The most basic metric is a Minkowski Space Metric in euclidian coordinates [t, x, y, z], which describes the shift for a flat space time, where the transformation between different frames of reference is given by the Lorentz transformation.
 
 <img width="1024" alt="Sem título 188" src="https://user-images.githubusercontent.com/9025599/171075079-4f8a7684-bd61-45fc-a5d1-14544d38b5cf.png">
 
@@ -49,7 +51,13 @@ The most basic metric is a Minkowski Space Metric, which describes the shift for
 
 We can map on a surface a set of vectors, indicating how our basis will change if we move across it. 
 
-Example: if we laid those shrinking football fields we are using as basis vectors across the entirety of manhattan, we would create a field of Football Fields, but since they are our basis vectors, we would call this field our vector field.
+Example: if we laid those shrinking football fields across the length of manhattan, each with a player at the end of it, their movement vectors will form a field of vectors. Every new player that stands at the end of a field, will have the same basis vector as the original player of that field.
+
+### Vectors Changing in More Than One Direction
+
+Depending on the shape of the manifold we are working with, the direction of an axis might changing, depending on what point the body we are measuring is. For that, the g[i, i] scalar is not enough to measure the change in basis. For that we use g[x, y], g[x, z] and other interpolations.
+
+Example: We can't lay football field across manhattan lengthwise, once manhattan is not a perfect rectangle. For a better approximation we'd have to contour the edges of the island with the fields. This way the end of one field won't be parallel to the end of its sucessor, the player's v'[x, x] vector, then, will have to change accordingly, i.e.: it won't be an arrow parallel to the field length, but pointing diagonally. For that it'll have to interpolate with the g[x, y] and g[y, x] scalars.
 
 ### Christoffel Symbols
 
