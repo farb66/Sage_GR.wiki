@@ -61,6 +61,16 @@ Example: We can't lay football field across manhattan lengthwise, once manhattan
 
 ![istockphoto-967993374-612x612](https://github.com/farb66/Sage_GR/assets/9025599/313cb74a-ebea-4c3c-8ac2-dd7a647a10c8)
 
+### Parallel Transport
+
+When you want to know the basis vector values for a position in the manifold that's not immediately adjacent to the current point position, you need to apply an operation called Parallel Transport, where a basis vector set parallel to the current one will e found anywhere along the current vector path, in the manifold.
+
+Example: In our football field covered Manhattan, a player wants to run from the souther most point to the northern most along the Hudson shore. In order to know what direction he'll be facing at the end of his run, he traced a path along the fields nearest to the shore, and applied the parallel transport operation on that line, inputing his current direction and the velocity he pretends to run in. 
+
+![IMG_7310](https://github.com/farb66/Sage_GR/assets/9025599/c6c545d5-ab78-413b-81c2-dc7185dacce2)
+
+Since that the player, who can only runs straight lines along the field, is magically transported to the next closest field in his intended path, the line he ran will be, for him, both a straight line, and the shortest possible path, and the vector set found at the end, parallel to the his current one.
+
 ### Christoffel Symbols
 
 A X by X by X matrix composed of four 4 X 4 matrixes derived from the metric tensor. This Tensor stores how the metric changes across the surface, by analyzing how the basis vectors changes across a pathway geodesic.
