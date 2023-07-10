@@ -71,7 +71,7 @@ Example: In our football field covered Manhattan, a player wants to run from the
 
 Since that the player, who can only runs straight lines along the field, is magically transported to the next closest field in his intended path, the line he ran will be, for him, both a straight line, and the shortest possible path, and the vector set found at the end, parallel to the his current one.
 
-### Christoffel Symbols
+## Christoffel Symbols
 
 A X by X by X matrix composed of four 4 X 4 matrixes derived from the metric tensor. This Tensor stores how the metric changes across the surface, by analyzing how the basis vectors changes across a pathway geodesic.
 
