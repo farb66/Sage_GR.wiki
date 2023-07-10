@@ -73,7 +73,7 @@ Since that the player, who can only runs straight lines along the field, is magi
 
 -->**Christoffel Symbols**
 
-A X by X by X matrix composed of four 4 X 4 matrixes derived from the metric tensor. This Tensor stores how the metric changes across the surface, by analyzing how the basis vectors changes across a pathway geodesic.
+The operation that'd execute a basis set's parallel transport is detailed in the Christoffel Tensor, Or Christoffel Symbols(𝛤). It is a Tensor of X by X by X dimension, interpolating each g[i, j] with the v[k, l] vector, to measure all the possible changes along all possible axis, giving us X matrices.
 
 Example: Suppose we still are measuring the length of Manhattan with the shrinking football fields. The Christoffel symbols will tell us the total change the ruler we are using(the football field) will suffer, when we finish measuring up Manhattan, where 𝛤(x, x, x) will tell how many feet total we lost measuring Manhattan, or how (x, x) will change across x
 
