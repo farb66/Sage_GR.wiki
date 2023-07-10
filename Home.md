@@ -59,7 +59,7 @@ Depending on the shape of the manifold we are working with, the direction of an 
 
 Example: We can't lay football field across manhattan lengthwise, once manhattan is not a perfect rectangle. For a better approximation we'd have to contour the edges of the island with the fields. This way the end of one field won't be parallel to the end of its sucessor, the player's v'[x, x] vector, then, will have to change accordingly, i.e.: it won't be an arrow parallel to the field length, but pointing diagonally. For that it'll have to interpolate with the g[x, y] and g[y, x] scalars.
 
-![istockphoto-967993374-612x612](https://github.com/farb66/Sage_GR/assets/9025599/313cb74a-ebea-4c3c-8ac2-dd7a647a10c8 | width=100)
+![istockphoto-967993374-612x612](https://github.com/farb66/Sage_GR/assets/9025599/313cb74a-ebea-4c3c-8ac2-dd7a647a10c8)
 
 ### Parallel Transport
 
@@ -67,7 +67,7 @@ When you want to know the basis vector values for a position in the manifold tha
 
 Example: In our football field covered Manhattan, a player wants to run from the souther most point to the northern most along the Hudson shore. In order to know what direction he'll be facing at the end of his run, he traced a path along the fields nearest to the shore, and applied the parallel transport operation on that line, inputing his current direction and the velocity he pretends to run in. 
 
-![IMG_7310](https://github.com/farb66/Sage_GR/assets/9025599/c6c545d5-ab78-413b-81c2-dc7185dacce2 | width=100)
+<img src="https://github.com/farb66/Sage_GR/assets/9025599/f3fd9162-c0cb-4240-85d3-a8c7ec3e6610" width=50% height=50%>
 
 Since that the player, who can only runs straight lines along the field, is magically transported to the next closest field in his intended path, the line he ran will be, for him, both a straight line, and the shortest possible path, and the vector set found at the end, parallel to the his current one.
 
