@@ -73,7 +73,7 @@ Since that the player, who can only runs straight lines along the field, is magi
 
 -->**Christoffel Symbols**
 
-The operation that'd execute a basis set's parallel transport is called Christoffel Tensor, Or Christoffel Symbols(𝛤). It is a Tensor of X by X by X dimension, interpolating each g[i, j] with the v[k, l] vector, to measure all the possible changes along all possible axis, giving us X matrices.
+The operation that'd execute a basis set's parallel transport is called Christoffel Tensor, Or Christoffel Symbols(𝛤). It is a Tensor of X by X by X dimension. Given that the line is a product of the starting vector basis, as well as the manifold g metric tensor; we can measure any basis before and after the current by interpolating each g[i, j] with the v[k, l] vector we have, to measure all the possible changes along all possible axis, giving us X matrices.
 
 [This might be useful to better understand such concept](https://youtu.be/3NnZzRb7L58)
 
