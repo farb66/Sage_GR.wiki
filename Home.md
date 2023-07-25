@@ -73,13 +73,14 @@ Since that the player, who can only runs straight lines along the field, is magi
 
 -->**Christoffel Symbols**
 
-The operation that'd execute a basis set's parallel transport is detailed in the Christoffel Tensor, Or Christoffel Symbols(𝛤). It is a Tensor of X by X by X dimension, interpolating each g[i, j] with the v[k, l] vector, to measure all the possible changes along all possible axis, giving us X matrices.
-
-Example: Suppose we still are measuring the length of Manhattan with the shrinking football fields. The Christoffel symbols will tell us the total change the ruler we are using(the football field) will suffer, when we finish measuring up Manhattan, where 𝛤(x, x, x) will tell how many feet total we lost measuring Manhattan, or how (x, x) will change across x
+The operation that'd execute a basis set's parallel transport is called Christoffel Tensor, Or Christoffel Symbols(𝛤). It is a Tensor of X by X by X dimension, interpolating each g[i, j] with the v[k, l] vector, to measure all the possible changes along all possible axis, giving us X matrices.
 
 [This might be useful to better understand such concept](https://youtu.be/3NnZzRb7L58)
 
-<img width="1024" alt="Sem título 243" src="https://user-images.githubusercontent.com/9025599/184706242-bce530eb-6432-44bf-b3d3-f87ec734c3d4.png">
+Example: In the line projected to become the player's path through manhattan S, the Christoffel Tensor will be able to tell which direction the player is facing, as well as his speed (basis vector), independent on what field in that path he is standing right now. This is done by taking having the partial derivative of each component of the line, as detailed in the image below. 
+
+<img src="https://github.com/farb66/Sage_GR/assets/9025599/6ca8f782-bb45-43cc-9d08-57db543123f0" width=50% height=50%>
+
 
 ### Riemann Tensors
 
