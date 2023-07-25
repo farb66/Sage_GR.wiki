@@ -45,7 +45,7 @@ Mapping the length of the field to the [x, x] axis, the g[x, x] scalar tells how
 
 The most basic metric is a Minkowski Space Metric in euclidian coordinates [t, x, y, z], which describes the shift for a flat space time, where the transformation between different frames of reference is given by the Lorentz transformation.
 
-<img width="1024" alt="Sem título 188" src="https://user-images.githubusercontent.com/9025599/171075079-4f8a7684-bd61-45fc-a5d1-14544d38b5cf.png" width=25% height=25%>
+<img src="https://user-images.githubusercontent.com/9025599/171075079-4f8a7684-bd61-45fc-a5d1-14544d38b5cf.png" width=50% height=50%>
 
 ### Vector Field
 
@@ -79,7 +79,7 @@ The operation that'd execute a basis set's parallel transport is called Christof
 
 Example: In the line projected to become the player's path through manhattan S, the Christoffel Tensor will be able to tell which direction the player is facing, as well as his speed (basis vector), independent on what field in that path he is standing right now. This is done by taking having the partial derivative of each component of the line, as detailed in the image below. 
 
-<img src="https://github.com/farb66/Sage_GR/assets/9025599/6ca8f782-bb45-43cc-9d08-57db543123f0" width=50% height=50%>
+<img src="https://github.com/farb66/Sage_GR/assets/9025599/6ca8f782-bb45-43cc-9d08-57db543123f0" width=75% height=75%>
 
 
 ### Riemann Tensors
