@@ -45,7 +45,7 @@ Mapping the length of the field to the [x, x] axis, the g[x, x] scalar tells how
 
 The most basic metric is a Minkowski Space Metric in euclidian coordinates [t, x, y, z], which describes the shift for a flat space time, where the transformation between different frames of reference is given by the Lorentz transformation.
 
-<img src="https://user-images.githubusercontent.com/9025599/171075079-4f8a7684-bd61-45fc-a5d1-14544d38b5cf.png" opacity=75% width=75% height=75%>
+<img src="https://user-images.githubusercontent.com/9025599/171075079-4f8a7684-bd61-45fc-a5d1-14544d38b5cf.png" width=75% height=75%>
 
 ### Vector Field
 
