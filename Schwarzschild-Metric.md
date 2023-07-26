@@ -7,11 +7,11 @@
 ***
 
 # Summary
-The Schwarzchild Metric is a 4 dimensional metric tensor describing a singularity with no angular momentum, nor Electro-Magnetic field around it. The body is assumed to be perfectly spherical [1], and thus symmetrical.
+The Schwarzchild Metric is a 3+1 dimensional metric tensor describing a body with no angular momentum, nor Electro-Magnetic field around it. The body is assumed to be perfectly spherical [1], and therefore symmetrical.
 
-The most commonly used coordinate system to describe such metric is a Spherical coordinate system, or Schwarzschild-Droste coordinate system, which would describe the orbit of an object free falling towards the massive body. 
+The most commonly used coordinate system to describe such metric is a spherical coordinate system called Schwarzschild-Droste coordinate system, which would describe the orbit of a free falling, test object, towards the test body, by measuring the horizontal, and vertical angles, as well as the distance expressed in terms of radius, from the body's center.
 
-![IMG_6974](https://user-images.githubusercontent.com/9025599/175790372-f2a42034-2eee-401c-bb37-6fc5cc870057.jpg)
+<img src="https://user-images.githubusercontent.com/9025599/175790372-f2a42034-2eee-401c-bb37-6fc5cc870057.jpg" width=75% height=75%>
 
 
 ***
@@ -19,9 +19,10 @@ The most commonly used coordinate system to describe such metric is a Spherical 
 
 # Metrics
 
-![Captura de Tela 2022-06-25 às 17 24 21](https://user-images.githubusercontent.com/9025599/175789584-c9d77370-7510-4e8e-8a09-4dfc39c9beb2.png)
+<img src="https://user-images.githubusercontent.com/9025599/175789584-c9d77370-7510-4e8e-8a09-4dfc39c9beb2.png" width=75% height=75%>
 
-This Metric is a 4x4 metric expanded from the Lorentz-Minkowski metric, where the local velocity of an object is a function of the massive body's gravitational pull, and both Newton's Gravitational constant G, and Light's Speed C are implicit.
+
+This metric tensor, g, is a 4x4 metric expanded from the Lorentz-Minkowski metric, giving global frame of reference(Frame of Reference of an object with v = c), in order to generalize the measurements; where the test object's current velocity, in its local frame of reference, is a function of the body's gravitational pull, given by the Newtonian Field Equation.
 
 ## Schwarzschild Transform
 
