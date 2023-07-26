@@ -26,7 +26,9 @@ This metric tensor, g, is a 4x4 metric expanded from the Lorentz-Minkowski metri
 
 ## Schwarzschild Transform
 
-As with the Lorentz Transform, the Schwarzchild Transform has the purpose to shift from one Reference Frame's coordinate system to another, by providing a matrix that'll shift each element of said coordinate to no another. In this case, the Schwarzschild Transform is composed of both it's own gamma function, that makes sure the Null Geodesic Reference shifts to one that's not in rest, by finding the shift in local velocity, and another function that hits from <T, x, y, z> to <t, 𝑟, 𝜃, 𝜙>, using trigonometric functions. Below, the we can see that its gamma function is an adaption of Lorentz's, but only for the local frame, since it's velocity is local.
+As with the Lorentz Transform, the Schwarzchild Transform will describe the Tangential Vector Field(field of basis vector around the body), by presenting the function g[i, j] that'll transform the current local basis of the free falling object into a global basis. In this case, the Schwarzschild Transform is composed of its gamma function, expanded from the Lorentz-Transform, as described earlier; and a coordinate transform function that shifts from <T, x, y, z> to <t, 𝑟, 𝜃, 𝜙>, through trigonometric function. 
+
+Below, there's this gamma function derivation is from Lorentz's:
 
 <img src="https://user-images.githubusercontent.com/9025599/175790380-d389478e-f717-4505-a3b8-d7721c784335.jpg" width=100% height=100% >
 
