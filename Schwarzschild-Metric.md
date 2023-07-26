@@ -22,13 +22,13 @@ The most commonly used coordinate system to describe such metric is a spherical 
 <img src="https://user-images.githubusercontent.com/9025599/175789584-c9d77370-7510-4e8e-8a09-4dfc39c9beb2.png" width=75% height=75%>
 
 
-This metric tensor, g, is a 4x4 metric expanded from the Lorentz-Minkowski metric, giving global frame of reference(Frame of Reference of an object with v = c), in order to generalize the measurements; where the test object's current velocity, in its local frame of reference, is a function of the body's gravitational pull, given by the Newtonian Field Equation.
+This metric tensor, g, is a 4x4 metric expanded from the Lorentz-Minkowski metric, giving global frame of reference(Frame of Reference of an object with v = c, or rest), in order to generalize the measurements; where the test object's current velocity, in its local frame of reference, is a function of the body's gravitational pull, given by the Newtonian Field Equation.
 
 ## Schwarzschild Transform
 
 As with the Lorentz Transform, the Schwarzchild Transform has the purpose to shift from one Reference Frame's coordinate system to another, by providing a matrix that'll shift each element of said coordinate to no another. In this case, the Schwarzschild Transform is composed of both it's own gamma function, that makes sure the Null Geodesic Reference shifts to one that's not in rest, by finding the shift in local velocity, and another function that hits from <T, x, y, z> to <t, 𝑟, 𝜃, 𝜙>, using trigonometric functions. Below, the we can see that its gamma function is an adaption of Lorentz's, but only for the local frame, since it's velocity is local.
 
-![IMG_6973](https://user-images.githubusercontent.com/9025599/175790380-d389478e-f717-4505-a3b8-d7721c784335.jpg)
+<img src="https://user-images.githubusercontent.com/9025599/175790380-d389478e-f717-4505-a3b8-d7721c784335.jpg" width=100% height=100% >
 
 ***
 
@@ -36,17 +36,18 @@ As with the Lorentz Transform, the Schwarzchild Transform has the purpose to shi
 
 ## Summary
 
-The main purpose of this code is to show an object's orbit around a massive Schwarzschild body, by using the examples from [2], [3] and [4].
+The following code show's the test object's free falling orbit around a Schwarzschild body, by using the examples from [2], [3] and [4].
 
-Through the code, two references frames will be created, one at rest, and one not, and the tangential vector space, that'll transfer one to the other.
+Through the code, two references frames will be created, one at rest(the global frame), and one free falling, where the metric tensor will serve as the tangential vector field making the transition between them.
 
 ## Code
 
 ### Set Up
 
-To set up the code, we used Latex to display equations and graphs, and python's time library to measure performance
+To set up the code, used Latex to display equations and graphs, and python's time library to measure performance
 
-![Captura de Tela 2022-07-11 às 16 32 07](https://user-images.githubusercontent.com/9025599/178343732-eb41e3f9-8887-4886-822c-7358e9ee42e9.png)
+<img src="https://user-images.githubusercontent.com/9025599/178343732-eb41e3f9-8887-4886-822c-7358e9ee42e9.png" width=100% height=100%>
+
 
 ### Creating the Space the basic coordinate system
 
