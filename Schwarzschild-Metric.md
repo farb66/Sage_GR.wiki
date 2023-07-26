@@ -46,7 +46,7 @@ Through the code, two references frames will be created, one at rest(the global 
 
 ### Set Up
 
-To set up the code, used Latex to display equations and graphs, and python's time library to measure performance
+First, setting Latex to display equations and graphs, and python's time library to measure performance has no effects on the general performance.
 
 <img src="https://user-images.githubusercontent.com/9025599/178343732-eb41e3f9-8887-4886-822c-7358e9ee42e9.png" width=100% height=100%>
 
