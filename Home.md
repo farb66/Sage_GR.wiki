@@ -88,7 +88,7 @@ While Christoffel Symbol can only tell you the basis vector along a projected 1D
 
 Example: Suppose that instead of only the shoreline, a player is given freedom to run across any field in the whole of Manhattan. Now there're far more than one line being projected from the player direction, but as many lines as combinations of fields. To know which direction he'd be facing at any of those lines, he'd have to use the Riemann tensor.
 
--->##Kretschmann scalar
+--> **Kretschmann scalar
 
 A Kretschmann scalar is an invariable function, meaning that, throughout a manifold, the expression is the same, independent of frame of reference, or worldline.
 
