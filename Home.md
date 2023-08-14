@@ -87,3 +87,11 @@ Example: In the line projected to become the player's path through manhattan S, 
 While Christoffel Symbol can only tell you the basis vector along a projected 1D line, a manifold consists of a N-Dimensional vector space, and therefore, another tool is needed, if you need to describe the vector changes along the entire manifold; for that, a tool interpolating each line function at each axis, represented by it's respected Christoffel symbol, with each possible direction a line can be projected. That's the purpose of the Riemann Tensor: a 4D Tensor, that stores the basis vector change, independent of what line is being projected.
 
 Example: Suppose that instead of only the shoreline, a player is given freedom to run across any field in the whole of Manhattan. Now there're far more than one line being projected from the player direction, but as many lines as combinations of fields. To know which direction he'd be facing at any of those lines, he'd have to use the Riemann tensor.
+
+-->##Kretschmann scalar
+
+A Kretschmann scalar is an invariable function, meaning that, throughout a manifold, the expression is the same, independent of frame of reference, or worldline.
+
+Given that the frame of reference F for any placement in a manifold is given by the current metric tensor g at [i, j], the tensor at [k, l], and the Riemman Transformation tensor R at [i, j, k, l], or g[i, j]*g[k, l]*R, the Kretschmann is K = F^2, where R down is just R [i, j, k, l], and R up is R [i, j, k, l] * (g[i, j]*g[k, l]*)^2.
+
+If plugged into the corresponding axis, as the axis gets closer to the singularity, the expression should extrapolate to infinity, detecting that, there is in fact a singularity, instead of a quirk from the coordinate system, akin to spherical systems for flat spaces.
